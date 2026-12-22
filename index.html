@@ -1,3 +1,15 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d223b"><meta name="description" content="광고 없는 날씨, 여러 예보를 한눈에."><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://xwmcqcujrsztmeeihbdo.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self';"><link rel="manifest" href="/tp-weather/manifest.webmanifest"><link rel="icon" href="/tp-weather/icon-192.png"><link rel="apple-touch-icon" href="/tp-weather/icon-192.png"><title>TP Weather</title>  <script type="module" crossorigin src="/tp-weather/index-CoTefpgD.js"></script>
   <link rel="stylesheet" crossorigin href="/tp-weather/index-KxiCzBU8.css">
+<style id="mobile-shortcuts-fix">
+/* Keep the bottom shortcuts inside the mobile viewport even if forecast data is wide. */
+html,body,#root{width:100%;max-width:100%;min-width:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+.forecast-shell,.forecast-section,.section-content,.compare-table-wrap,.hour-grid{min-width:0;max-width:100%}
+.forecast-shortcuts{box-sizing:border-box;left:0;right:auto;width:100%;max-width:100vw;max-width:100dvw;min-width:0;padding-left:max(6px,env(safe-area-inset-left,0px));padding-right:max(6px,env(safe-area-inset-right,0px))}
+.forecast-shortcuts-inner{box-sizing:border-box;width:100%;min-width:0;max-width:930px;grid-template-columns:repeat(var(--shortcut-columns,4),minmax(0,1fr));gap:3px}
+.forecast-shortcuts button{box-sizing:border-box;width:100%;max-width:100%;min-width:0;padding:5px 1px;font-size:clamp(10px,calc(90vw / var(--shortcut-columns,4) / 5.2),14px);line-height:1.15;overflow-wrap:anywhere}
+.forecast-shortcuts button span{display:block;max-width:100%;min-width:0;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+.forecast-shortcuts button svg{width:20px;height:20px;max-width:100%}
+@media(max-width:420px){.top{flex-wrap:wrap;gap:8px}.favorites-heading{flex:1;min-width:0}.favorite-dropdown{flex:1;min-width:0}.edit-favorites{flex:none;white-space:nowrap}}
+</style>
 </head><body><div id="root"></div></body></html>
