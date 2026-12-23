@@ -1,4 +1,4 @@
-const CACHE="tp-weather-pages-offline-v1";
+const CACHE="tp-weather-pages-offline-v2";
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
  const r=await fetch("/tp-weather/offline.html",{cache:"reload",credentials:"omit"});
