@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102238">
+<title>TP Weather v2.0.12 — 릴리즈 노트</title>
+<style>
+:root{color-scheme:dark;--bg:#0c192a;--surface:#142a40;--text:#edf6ff;--muted:#abc1d5;--blue:#8cdbff;--gold:#f7d575;--border:#2e4964}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#203d59 0,transparent 600px),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.65;overflow-wrap:break-word}main{max-width:680px;margin:auto;padding:28px 20px 48px}header{padding:16px 0 24px}.brand{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:700}.brand img{width:44px;height:44px;border-radius:12px}h1{font-size:clamp(30px,8vw,46px);line-height:1.18;margin:22px 0 12px;letter-spacing:-.04em}h2{font-size:21px;line-height:1.35;margin:0 0 12px;color:var(--blue);letter-spacing:-.025em}p{margin:0 0 12px}p:last-child{margin-bottom:0}.date,.sub{color:var(--muted)}.date{font-size:14px}.lead{font-size:18px;margin-top:14px}section{background:linear-gradient(145deg,#19334c,var(--surface));border:1px solid var(--border);border-radius:18px;padding:20px;margin:14px 0}ul{padding-left:1.2em;margin:8px 0 0}li{margin:8px 0}strong{color:#fff}a{color:var(--blue)}.button{display:block;text-align:center;background:#8cdbff;color:#0d2335;border-radius:12px;padding:13px 16px;font-weight:750;text-decoration:none;margin:18px 0}.providers{margin-top:12px;display:grid;gap:8px}.provider{padding:10px 12px;border-radius:9px;background:#10263b}.provider b{display:block;color:var(--gold);font-size:13px}.note{font-size:14px;color:var(--muted)}footer{color:var(--muted);text-align:center;font-size:13px;margin-top:30px}a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+</style>
+</head>
+<body><main>
+<header><div class="brand"><img src="../icon-192.png" alt="">TP Weather</div><p class="date">정식 업데이트 · 2026년 12월 29일</p><h1>v2.0.12<br>릴리즈 노트</h1><p class="lead">비와 눈을 더 명확하게, 기온과 체감온도를 한눈에. 지역에 맞는 예보를 더 편리하게 비교할 수 있습니다.</p><p class="sub">이전 정식판 v2.0.6 이후 주요 변경사항</p><a class="button" href="../">TP Weather 실행</a></header>
+<section><h2>눈·적설량 예보 개선</h2><ul><li>눈과 진눈깨비는 비와 구별되는 날씨 아이콘으로 표시합니다.</li><li>강수량은 물로 환산한 양(mm), 예상 적설량은 새로 내릴 눈의 깊이(cm)로 구분합니다.</li><li>현재 날씨 비교와 시간별·일별 예보에서도 제공되는 눈 정보를 확인할 수 있습니다.</li></ul><p class="note">예상 적설량은 쌓여 있는 전체 눈의 깊이가 아닙니다. 제공자가 값을 주지 않는 경우에는 —로 표시합니다.</p></section>
+<section><h2>현재 날씨에 향후 24시간 그래프 추가</h2><ul><li>단일 제공자를 선택하면 현재 날씨 아래에서 <strong>기온과 체감온도</strong>를 동시에 확인할 수 있습니다.</li><li>강수·강설 확률과 강수량·예상 적설량을 자료가 있는 경우 함께 표시합니다.</li><li>현지 시각과 날짜 변경을 표시하고, 새로운 고대비 날씨 아이콘으로 시간대별 날씨를 빠르게 파악할 수 있습니다.</li></ul></section>
+<section><h2>48시간 예보 그래프 개선</h2><ul><li>강수량과 적설량 막대를 서로 다른 영역에 표시해 단위를 혼동하지 않도록 했습니다.</li><li>축 명칭과 단위, 수치, 점선 기준선 및 배경 색상을 정리했습니다.</li><li>기온·바람 비교에서 제공자별 실제 기온과 <strong>평균 체감온도</strong>를 같은 온도 축에 표시하고, 풍속은 막대로 비교합니다.</li><li>평균 체감온도는 해당 시간의 유효한 체감온도 자료를 기준으로 계산합니다.</li></ul></section>
+<section><h2>지역별 제공자 자동 선택 개선</h2><p>조회 지역에 맞게 세 개의 예보 제공자를 자동 선택합니다.</p><div class="providers"><div class="provider"><b>한국</b>기상청 · Open-Meteo · QWeather</div><div class="provider"><b>일본</b>일본기상청 · Open-Meteo · QWeather</div><div class="provider"><b>미국</b>GFS · Open-Meteo · QWeather</div><div class="provider"><b>기타 해외</b>Open-Meteo · QWeather · Visual Crossing</div></div><p class="note" style="margin-top:12px">AccuWeather는 자동 선택에서는 제외되지만 설정에서 수동으로 선택할 수 있습니다.</p></section>
+<section><h2>일별 예보와 상세 정보 개선</h2><ul><li>일별 예보 비교에서 하루 전체만 보거나 오전·오후 상세 비교를 함께 볼 수 있습니다.</li><li>풍향을 북·북동·북북동 등 방위로 표시합니다.</li><li>풍향과 일출·일몰 정보를 현재 날씨에 통합했습니다.</li></ul></section>
+<section><h2>가독성과 데이터 안정성 개선</h2><ul><li>지원하지 않는 지역의 예보 및 비정상적인 결측값을 실제 기온·확률·강수량처럼 표시하지 않도록 개선했습니다.</li><li>강수·강설 확률 표기를 정리하고 그래프의 단위와 아이콘을 더욱 읽기 쉽게 만들었습니다.</li><li>기존 한글·영문 설정, 즐겨찾기 및 자동 업데이트 기능을 유지합니다.</li></ul></section>
+<section><h2>업데이트 방법</h2><p>기존 앱을 실행하거나 브라우저에서 새로고침하세요. 최신 버전을 확인하는 데 시간이 걸릴 수 있습니다. 기존 앱을 삭제하거나 다시 설치할 필요는 없습니다.</p><a class="button" href="../">정식판 열기</a><p class="note">예보는 제공자별로 다를 수 있으며, 관측값이나 실제 날씨와 일치하지 않을 수 있습니다.</p></section>
+<footer>TP Weather · 광고 없는 날씨 비교</footer>
+</main></body></html>
